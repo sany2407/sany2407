@@ -143,7 +143,7 @@ I'm interested in connecting with developers, AI engineers, and builders working
 
 - 💻 **GitHub:** [@sany2407](https://github.com/sany2407)
 - 🌐 **Website:** [InnoCollab](https://innocollab.in)
-- 🌐 **Portfolio:** [Sany Portfolio](https://sany-portfolio-one.vercel.app/)
+- 🌐 **Portfolio:** [Sany Portfolio](https://www.sanytech.in/)
 
 Always learning. Always building. Moving toward the future of AI engineering.
 
